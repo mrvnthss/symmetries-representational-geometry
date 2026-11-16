@@ -15,7 +15,19 @@ Representations are routinely used across machine learning, psychology, and neur
 
 ## Installation
 
-This project uses [`uv`](https://docs.astral.sh/uv/) for dependency management and requires Python 3.13 or newer. With `uv` installed, clone the repository and sync the pinned environment:
+This project uses [`uv`](https://docs.astral.sh/uv/) for dependency management and requires Python 3.13 or newer. To install `uv` on macOS or Linux, run:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+If your system doesn't have `curl`, use `wget` instead:
+
+```bash
+wget -qO- https://astral.sh/uv/install.sh | sh
+```
+
+See the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) for other options. With `uv` installed, clone the repository and sync the pinned environment:
 
 ```bash
 git clone https://github.com/mrvnthss/symmetries-representational-geometry.git
