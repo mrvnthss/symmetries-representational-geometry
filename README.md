@@ -1,9 +1,9 @@
 # Parameter Symmetries Determine Representational Geometry in Overparameterized Nonlinear Networks
 
-[![arXiv](https://img.shields.io/badge/arXiv-2609.39078-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.39078)
+[![OpenReview](https://img.shields.io/badge/OpenReview-NeurIPS_2026-8c1b13)](https://openreview.net/forum?id=hBTMHDGZsj)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24133031.svg)](https://doi.org/10.5281/zenodo.24133031)
 
-Code and figure sources accompanying our paper "[Parameter Symmetries Determine Representational Geometry in Overparameterized Nonlinear Networks](https://arxiv.org/abs/2609.39078)" (NeurIPS 2026).
+Code and figure sources accompanying our paper "[Parameter Symmetries Determine Representational Geometry in Overparameterized Nonlinear Networks](https://openreview.net/forum?id=hBTMHDGZsj)" (NeurIPS 2026).
 
 <p align="center">
   <img src="figures/main/primitives/primitives-preview.png" width="860">
@@ -117,7 +117,7 @@ tests/                # unit tests
 	address   = {Paris, France},
 	title     = {Parameter symmetries determine representational geometry in overparameterized nonlinear networks},
 	volume    = {39},
-	url       = {https://arxiv.org/abs/2609.39078},
+	url       = {https://openreview.net/forum?id=hBTMHDGZsj},
 	booktitle = {Advances in {Neural} {Information} {Processing} {Systems}},
 	publisher = {Curran Associates, Inc.},
 	author    = {Theiss, Marvin and Braun, Lukas and Saxe, Andrew M. and Grant, Erin},

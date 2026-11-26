@@ -61,7 +61,7 @@ dev = [
 
 [project.urls]
 Repository = "https://github.com/mrvnthss/symmetries-representational-geometry"
-Paper = "https://arxiv.org/abs/2609.39078"
+Paper = "https://openreview.net/forum?id=hBTMHDGZsj"
 
 [build-system]
 requires = ["hatchling"]
